@@ -171,4 +171,4 @@ while intent != numero_secret:
   elif intent > numero_secret:
     print("El número secret és més petit.")
   else:
-    print("Felicitats! L'has encertat.")
+    print("Felicitats! has encertat.")
