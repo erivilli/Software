@@ -131,18 +131,19 @@ else:
 latencia = float(input("Introdueix la latència en ms: "))
 perdua = float(input("Introdueix el percentatge de paquets perduts: "))
 
-if latencia < 0:
-    print("La latència no pot ser negativa.")
-elif perdua < 0 or perdua > 100:
-    print("La pèrdua de paquets ha d'estar entre el 0 % i el 100 %.")
-elif latencia <= 30 and perdua <= 1:
-    print("La connexió és excel·lent.")
-elif latencia <= 80 and perdua <= 3:
-    print("La connexió és bona.")
-elif latencia <= 150 and perdua <= 5:
-    print("La connexió és acceptable.")
-else:
-    print("La connexió és deficient.")
+if latencia < 0 or perdua < 0 or perdua > 100:
+    print("La latència ha de ser positiva i la pèrdua de paquets ha d'estar entre el 0 % i el 100 %.")    
+
+
+else: 
+    if latencia <= 30 and perdua <= 1:
+        print("La connexió és excel·lent.")
+    elif latencia <= 80 and perdua <= 3:
+        print("La connexió és bona.")
+    elif latencia <= 150 and perdua <= 5:
+        print("La connexió és acceptable.") 
+    else:
+        print("La connexió és deficient.")
 
 
 # Exercici 11: Cost mensual d'un pla de dades

@@ -114,13 +114,61 @@ print(f"La suma total és: {suma}")
 # Comptabilitza quantes xifres té fent servir un bucle while.
 # Finalment, imprimeix el nombre de xifres.
 
+numero = int(input("Introdueix un número enter positiu: "))
+
+# Guardem el valor original per mostrar-lo al final
+original = numero
+comptador = 0
+
+# Cas especial: el 0 té 1 xifra
+if numero == 0:
+    comptador = 1
+else:
+    # Dividim entre 10 (divisió entera) fins que no quedi cap xifra
+    while numero > 0:
+        numero = numero // 10  
+        comptador += 1
+
+print(f"El número {original} té {comptador} xifres.")
+
 # Exercici 9: Seqüència de Fibonacci
 # Demana a l'usuari quants termes de la seqüència de Fibonacci vol veure.
 # Imprimeix aquest nombre de termes fent servir un bucle while.
 # La seqüència comença per 0 i 1; cada terme següent és la suma dels dos anteriors.
 
+n = int(input("Quants termes de la seqüència de Fibonacci vols veure? "))
+
+# Inicialitzem els dos primers termes de la seqüència
+a = 0
+b = 1
+comptador = 0
+
+if n <= 0:
+    print("Introdueix un número positiu més gran que no sigui 0")
+
+else:
+    print(f"\nPrimers {n} termes de Fibonacci:")
+    while comptador < n:
+        print(a)
+        seguent = a + b   # Calculem el terme següent sumant els dos anteriors
+        a = b             # Desplacem 'a' cap al següent valor
+        b = seguent       # Actualitzem 'b' amb el nou terme calculat
+        comptador += 1
 # Exercici 10: Joc d'endevinar el número
 # El número secret és el 7.
 # Demana a l'usuari que provi d'endevinar-lo i continua demanant números amb un bucle while
 # fins que l'encerti.
 # Després de cada intent incorrecte, indica si el número secret és més gran o més petit.
+
+numero_secret = 7
+intent = None
+
+while intent != numero_secret:
+  intent = int(input("Endevina el número secret: "))
+
+  if intent < numero_secret:
+    print("El número secret és més gran.")
+  elif intent > numero_secret:
+    print("El número secret és més petit.")
+  else:
+    print("Felicitats! L'has encertat.")

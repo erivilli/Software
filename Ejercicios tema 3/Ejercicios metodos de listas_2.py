@@ -4,7 +4,6 @@
 # Afegeix-hi el nombre 6 al final fent servir append().
 # Insereix-hi el nombre 10 a la posició 2 fent servir insert().
 # Modifica el primer element de la llista perquè sigui 0.
-print("\Exercici 1:")
 llista = [1, 2, 3, 4, 5]
 llista.append(6)
 llista.insert(2, 10)
@@ -20,7 +19,6 @@ print(llista)
 # Elimina l'element de l'índex 3 de llista_a fent servir pop(). Imprimeix l'element eliminat.
 # Buida completament llista_b fent servir clear().
 
-print("\nExercici 2:")
 llista_a = [1, 2, 3]
 llista_b = [4, 5, 6, 1, 2]
 llista_a.extend(llista_b)
@@ -37,7 +35,6 @@ print("Llista b:", llista_b)
 # (sense incloure el 5).
 # Imprimeix la llista resultant.
 
-print("\nExercici 3:")
 llista = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
 del llista[2:5]
 print(llista) 
@@ -48,7 +45,6 @@ print(llista)
 # Compta quantes vegades apareix el nombre 2 a la llista fent servir count().
 # Comprova si el nombre 7 és a la llista fent servir in.
 
-print("\nExercici 4:")
 llista = [5, 2, 8, 1, 9, 4, 2]
 llista.sort()
 quantitat_dos = llista.count(2)
@@ -65,7 +61,6 @@ print(f"Hi ha el 7?: {hi_ha_el_set}")
 # Modifica a 10 el primer element de la llista referencia.
 # Imprimeix les quatre llistes (original, copia_1, copia_2 i referencia) i observa'n els canvis.
 
-print("\nExercici 5:")
 original = [1, 2, 3]
 copia_1 = original[:]
 copia_2 = original.copy()
@@ -80,7 +75,6 @@ print(f"Referència: {referencia}")
 # Crea una llista amb les cadenes següents: ["Poma", "pera", "PLÀTAN", "taronja"].
 # Ordena la llista sense distingir entre majúscules i minúscules.
 
-print("\nExercici 6:")
 cadenes = ["Poma", "pera", "PLÀTAN", "taronja"]
 cadenes.sort(key=str.lower)
 print(cadenes) 
