@@ -141,3 +141,8 @@ print(f"Taxa d'error de bits (BER): {taxa_error:.4f}")
 # frequencies = [50, 100, 500, 1000]
 # Fent servir un bucle for, calcula el període de cada senyal amb la fórmula
 # T = 1 / f i imprimeix cada freqüència amb el seu període en segons.
+frequencies = [50, 100, 500, 1000]
+
+for f in frequencies:
+    t = 1 / f
+    print(f"Freqüència: {f} Hz -> Període: {t} s")
